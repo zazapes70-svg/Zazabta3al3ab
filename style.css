@@ -1,0 +1,45 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    /*  √ﬂœ „‰ Ê÷⁄ ’Ê— ﬂ »«”„ background.jpg ›Ì ‰›” «·„Ã·œ */
+    background: url('background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.7); /* ÿ»ﬁ… ‘›«›… Œ·› «·‰’ ·÷„«‰ «·ﬁ—«¡… */
+    padding: 50px;
+    border-radius: 15px;
+    border: 2px solid #fc0404;
+}
+
+h1 { font-size: 3rem; margin-bottom: 10px; }
+p { font-size: 1.2rem; color: #ccc; }
+
+.footer {
+    margin-top: 30px;
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+/* Õ—ﬂ… »”Ìÿ… ·· Õ„Ì· */
+.loader {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
