@@ -1,23 +1,23 @@
-!DOCTYPE html
-html manifest=cache.appcache
-head
-    meta charset=UTF-8
-    meta name=viewport content=width=device-width, initial-scale=1.0
-    titleZaza Store - Exploit Hosttitle
-    link rel=stylesheet href=style.css
-head
-body
-    div class=container
-        h1 id=statusJailbreaking... span class=loaderspanh1
-        p id=infoPlease wait, initializing system...p
+<!DOCTYPE html>
+<html manifest="cache.appcache">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaza Store - Exploit Host</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="status">Jailbreaking... <span class="loader"></span></h1>
+        <p id="info">Please wait, initializing system...</p>
         
-        div class=footer
-            pPowered by Zaza Store Automationp
-        div
-    div
+        <div class="footer">
+            <p>Powered by Zaza Store Automation</p>
+        </div>
+    </div>
 
-    script src=payload.jsscript
-    script type=module src=alert.mjsscript
-    script src=main.jsscript
-body
-html
+    <script src="payload.js"></script>
+    <script type="module" src="alert.mjs"></script>
+    <script src="main.js"></script>
+</body>
+</html>
